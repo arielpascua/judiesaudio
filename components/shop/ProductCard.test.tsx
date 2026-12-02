@@ -65,6 +65,6 @@ describe('ProductGrid', () => {
     const products = [byId('ja-sw-01'), byId('ja-ce-01')];
     render(<ProductGrid products={products} />);
     const hrefs = screen.getAllByRole('link').map((a) => a.getAttribute('href'));
-    expect(hrefs).toEqual(['/models/dagundong-12s', '/models/langit-6c']);
+    expect(hrefs).toEqual(['/models/dagundong-12s', '/models/test-langit-6c']);
   });
 });

@@ -67,7 +67,7 @@ describe('/models/[slug] datasheet', () => {
   });
 
   it('lists the packs as a label and a unit count, with no amount', async () => {
-    render(await run('langit-6c'));
+    render(await run('test-langit-6c'));
     const list = screen.getByRole('heading', { name: 'Supplied as' }).nextElementSibling as HTMLElement;
     expect(Array.from(list.querySelectorAll('li')).map((li) => li.textContent)).toEqual(['Single unit', 'Carton of 10 · 10']);
   });

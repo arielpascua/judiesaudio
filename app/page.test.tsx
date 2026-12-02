@@ -45,8 +45,8 @@ describe('home page (R-B2B-1)', () => {
     expect(panel.textContent).toMatch(/illustration/i);
     expect(panel.querySelectorAll('.led-bar').length).toBeGreaterThanOrEqual(16);
     expect(panel.querySelector('path.trace-draw')).not.toBeNull();
-    // The curve belongs to the first featured model that makes sound (Langit 6C, 70 Hz to 20 kHz).
-    expect(panel.textContent).toContain('Langit 6C · −10 dB at 70 Hz and 20 kHz');
+    // The curve belongs to the first featured model that makes sound (Test-Langit 6C, 70 Hz to 20 kHz).
+    expect(panel.textContent).toContain('Test-Langit 6C · −10 dB at 70 Hz and 20 kHz');
   });
 
   it('the venue finder lists every venue that has models and starts with no selection', async () => {

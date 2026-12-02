@@ -120,8 +120,8 @@ const SEEDS: Seed[] = [
     blurb: 'Sixteen drivers make a tall, tightly controlled vertical beam that carries to the back of a long room while leaving the walls and ceiling alone.',
     install: SPEAKER_INSTALL },
   // ---- ceiling: Langit ---------------------------------------------------
-  { id: 'ja-ce-01', name: 'Langit 6C', series: 'Langit', category: 'ceiling', art: 'ceiling', mounting: 'ceiling', finish: WHITE,
-    applications: ['retail', 'hospitality', 'corporate', 'restaurant-bar'], unit: 4200, packs: ['single', 'pack-10'],
+  { id: 'ja-ce-01', name: 'Test-Langit 6C', series: 'Langit', category: 'ceiling', art: 'ceiling', mounting: 'ceiling', finish: WHITE,
+    applications: ['retail', 'hospitality', 'corporate', 'restaurant-bar'], unit: 100, packs: ['single', 'pack-10'],
     specs: { lowHz: 70, highHz: 20000, maxSplDb: 102, powerW: 30, impedanceOhm: null, constantVoltage: true, coverage: '160°',
       drivers: '1 × 6.5″ woofer with 1″ tweeter on a pivot', ip: null, weightKg: 2.1, dimensionsMm: [225, 90, 225], woofers: 1, wooferIn: 6.5 },
     short: 'The in-ceiling workhorse for shops, offices and corridors.',

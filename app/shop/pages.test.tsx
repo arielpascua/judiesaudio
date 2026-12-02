@@ -106,7 +106,7 @@ describe('public catalogue shows no prices and links each card to its datasheet 
   it('/shop/category/ceiling (landing) has no price and links to datasheets', async () => {
     const { container } = render(await LandingPage({ params: Promise.resolve({ facet: 'category', value: 'ceiling' }) }));
     expect(container.textContent).not.toMatch(NO_PRICE);
-    expect(modelLinks(container)).toEqual(['/models/langit-6c', '/models/langit-8c', '/models/langit-4s-pendant']);
+    expect(modelLinks(container)).toEqual(['/models/test-langit-6c', '/models/langit-8c', '/models/langit-4s-pendant']);
     expect(within(container).getByRole('heading', { level: 2, name: 'Models' }).className).toContain('sr-only');
     expect(screen.getByRole('heading', { level: 1, name: 'Ceiling speakers' })).toBeInTheDocument();
   });
